@@ -1,0 +1,2 @@
+I use PHP 8.2 with PDO and MySQL. Show me some less common PDO fetch modes
+with a one-line example of each, using a students(id, name, course) table.

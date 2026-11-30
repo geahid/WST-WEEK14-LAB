@@ -1,0 +1,16 @@
+Stack: PHP 8.2, MySQL 8 via PDO, plain HTML output, no framework.
+
+Table (real schema):
+students(id INT PK AUTO_INCREMENT, name VARCHAR(60), course VARCHAR(40), year_level TINYINT)
+
+Write one function, getStudentsPage(PDO $pdo, int $page, int $perPage): array
+that returns the rows for that page, plus a small script that prints them
+as an HTML table with Previous / Next links.
+
+Constraints:
+- page comes from $_GET['page'] and must not be trusted
+- 5 rows per page
+- prepared statements only, no string-built SQL
+- escape everything printed to HTML
+- sort by id so pages are stable
+- no real data, synthetic only
